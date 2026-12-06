@@ -1,0 +1,21 @@
+{"reports": [
+  {"id": "BAD-1", "kind": "series",
+   "returns": ["0.010", "-0.020", "0.015", "-0.005", "0.012", "-0.030", "0.020", "0.004", "-0.010", "0.008"],
+   "periods_per_year": 252,
+   "conventions": {"ddof": 1, "annualization": 252, "rf": "0", "rf_mode": "annual_geometric", "missing": "skip", "sortino": "target_downside"},
+   "stated": {"sharpe": "0.412255"}},
+  {"id": "BAD-2", "kind": "series",
+   "returns": ["0.010", "-0.020", "0.015", null, "0.012", "-0.030", "0.020", "0.004", "-0.010", "0.008"],
+   "periods_per_year": 252, "annualized_cagr": true,
+   "conventions": {"ddof": 1, "annualization": 252, "rf": "0", "rf_mode": "annual_geometric", "missing": "skip", "sortino": "target_downside"},
+   "stated": {"cagr": "0.217763"}},
+  {"id": "BAD-3", "kind": "series",
+   "returns": ["-0.05", "0.02", "-0.01", "0.03"], "periods_per_year": 12,
+   "conventions": {"ddof": 1, "annualization": 12, "rf": "0", "rf_mode": "annual_geometric", "missing": "skip", "sortino": "target_downside"},
+   "stated": {"max_drawdown": "-0.010000"}},
+  {"id": "BAD-4", "kind": "cashflow", "period_start": "2025-11-01", "period_end": "2025-11-30",
+   "begin_value": "100000", "end_value": "160000",
+   "flows": [{"date": "2025-11-11", "amount": "50000"}],
+   "large_flow_pct": "10", "day_weight": "end_of_day", "label": "TWR",
+   "stated": {"twr": "0.075000"}}
+]}

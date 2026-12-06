@@ -1,0 +1,19 @@
+{"reports": [
+  {"id": "SER-1", "kind": "series",
+   "returns": ["0.010", "-0.020", "0.015", "-0.005", "0.012", "-0.030", "0.020", "0.004", "-0.010", "0.008"],
+   "periods_per_year": 252,
+   "conventions": {"ddof": 1, "annualization": 252, "rf": "0", "rf_mode": "annual_geometric", "missing": "skip", "sortino": "target_downside"},
+   "stated": {"sharpe": "0.391100", "sortino": "0.531928", "cagr": "0.073259", "total_return": "0.002809", "max_drawdown": "-0.030000"}},
+  {"id": "CF-1", "kind": "cashflow", "period_start": "2025-11-01", "period_end": "2025-11-30",
+   "begin_value": "100000", "end_value": "160000",
+   "flows": [{"date": "2025-11-11", "amount": "50000", "value_before": "120000"}],
+   "large_flow_pct": "10", "day_weight": "end_of_day", "label": "TWR",
+   "stated": {"twr": "0.129412", "modified_dietz": "0.075000"}},
+  {"id": "CF-2", "kind": "cashflow", "period_start": "2008-01-01", "period_end": "2009-04-01",
+   "begin_value": "10000", "end_value": "13000", "flows": [], "large_flow_pct": "10",
+   "day_weight": "end_of_day", "label": "MWR",
+   "dated_flows": [{"date": "2008-01-01", "amount": "-10000"}, {"date": "2008-03-01", "amount": "2750"},
+                   {"date": "2008-10-30", "amount": "4250"}, {"date": "2009-02-15", "amount": "3250"},
+                   {"date": "2009-04-01", "amount": "2750"}],
+   "stated": {"xirr": "0.373363"}}
+]}
